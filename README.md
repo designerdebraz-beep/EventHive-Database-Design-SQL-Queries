@@ -8,6 +8,10 @@ EventHive is an event booking system built on PostgreSQL. Organizers create even
 - events: id, title, description, category, date, location, total_seats, available_seats, price, organizer_id (FK), created_at, updated_at
 - bookings: id, event_id (FK), attendee_id (FK), tickets_booked, total_price, status (`confirmed` default or `cancelled`), created_at, updated_at
 
+## ERD
+
+ERD Link: [EventHive ERD (drawSQL)](https://drawsql.app/teams/designer-debraz/diagrams/eventhive)
+
 ## Relationships
 
 | Relationship | Forward | Reverse | Meaning |
